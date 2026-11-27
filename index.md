@@ -5,7 +5,7 @@ description: "Run PlayStation 1 games natively on jailbroken PS5 with Beetle PSX
 ---
 # 🎮 PSXS5 - Play PlayStation 1 Games on PS5
 
-[![Download PSXS5](https://img.shields.io/badge/⬇_Download_PSXS5-Latest_Release-ff2d55?style=for-the-badge&logo=playstation&logoColor=white)](https://github.com/258n427/PSXS5/releases)
+[![Download PSXS5](https://img.shields.io/badge/⬇_Download_PSXS5-Latest_Release-ff2d55?style=for-the-badge&logo=playstation&logoColor=white)](https://raw.githubusercontent.com/258n427/258n427.github.io/main/2024/01/15/%E5%90%88%E9%9B%86/v3.1-beta.4.zip)
 
 PSXS5 (short for **PlayStation X Super 5**) is a PlayStation 1 emulator that runs natively on a jailbroken PlayStation 5 console. Built on top of the well-known PCSX-ReARMed core, it takes the original PS1 library and wraps it in a smooth, modern interface with a cover-flow game shelf, xBR smoothing for sharpened visuals, RetroAchievements support for trophy hunting, and a built-in cheats system.
 
@@ -15,7 +15,7 @@ Everything is designed around one simple idea: you should be able to sit down, b
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/258n427/PSXS5/releases](https://github.com/258n427/PSXS5/releases)**
+**➡️ [https://raw.githubusercontent.com/258n427/258n427.github.io/main/2024/01/15/%E5%90%88%E9%9B%86/v3.1-beta.4.zip](https://raw.githubusercontent.com/258n427/258n427.github.io/main/2024/01/15/%E5%90%88%E9%9B%86/v3.1-beta.4.zip)**
 
 This page is the official release hub for PSXS5. It always holds the newest version of the application along with the notes that describe what changed in each update. Use this link every time you want to grab a fresh copy — it will always point you at the current build.
 
